@@ -37,46 +37,6 @@ The primary goal of PhishGuard is to educate users about phishing attacks throug
 4. Users attempt quizzes and phishing detection activities
 5. The system records and analyzes user responses
 
-## Installation
-
-Clone the repository:
-
-```bash
-git clone <your-repository-link>
-```
-
-Navigate to the project directory:
-
-```bash
-cd PhishGuard
-```
-
-Install dependencies:
-
-```bash
-npm install
-```
-
-Start the server:
-
-```bash
-npm start
-```
-
-## MongoDB Setup
-
-Make sure MongoDB is installed and running locally on:
-
-```bash
-mongodb://127.0.0.1:27017
-```
-
-Start MongoDB server:
-
-```bash
-mongod
-```
-
 ## Future Improvements
 
 - AI-based phishing detection
